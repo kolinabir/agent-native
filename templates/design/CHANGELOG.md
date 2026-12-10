@@ -5,6 +5,10 @@ from the command menu (Cmd+K → "What's new") or from Settings.
 
 ## 2026-12-09
 
+### Improved
+
+- The editor chat greets you with a pick-up prompt when your design already has screens
+
 ### Fixed
 
 - The toolbar's Frame button now shows the shape you picked, so you can see which tool is active.

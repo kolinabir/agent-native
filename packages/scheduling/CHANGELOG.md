@@ -1,5 +1,23 @@
 # @agent-native/scheduling
 
+## 0.4.14
+
+### Patch Changes
+
+- Release all public npm packages with a patch version bump.
+- Updated dependencies [cb86b70]
+- Updated dependencies [4ca645e]
+- Updated dependencies [dd6b083]
+- Updated dependencies [dd6b083]
+- Updated dependencies [760efbd]
+- Updated dependencies [d77cee5]
+- Updated dependencies
+- Updated dependencies [e5f4ea0]
+- Updated dependencies [e376052]
+- Updated dependencies [10fc029]
+- Updated dependencies [1402ffa]
+  - @agent-native/toolkit@0.241.0
+
 ## 0.4.13
 
 ### Patch Changes
@@ -1548,18 +1566,5 @@
 - Updated dependencies [f0fb6c5]
 - Updated dependencies [03711a6]
   - @agent-native/toolkit@0.19.0
-
-## 0.1.53
-
-### Patch Changes
-
-- Release all public npm packages with a patch version bump.
-- Updated dependencies [844fa10]
-- Updated dependencies [4af2889]
-- Updated dependencies
-- Updated dependencies [dcc9f89]
-- Updated dependencies [163dd55]
-- Updated dependencies [5b7a8ea]
-  - @agent-native/toolkit@0.18.0
 
 For the full list of releases, see the [changelog archive](./changelog/archive/CHANGELOG.md).

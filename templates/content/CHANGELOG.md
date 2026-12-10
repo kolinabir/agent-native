@@ -3,6 +3,18 @@
 All notable user-facing changes to Agent-Native Content are documented here. Open it any
 time from the command menu (Cmd+K → "What's new").
 
+## 2026-12-09
+
+### Fixed
+
+- The page editor no longer crashes on document-level pointer movement.
+
+## 2026-12-08
+
+### Added
+
+- A collection's webhooks can now send an event when a row is added, whether in the app, by an agent, through a form, as a duplicate or by a source sync, and once each time a connected GitHub source syncs new or changed rows or a connected Builder model syncs new rows. Collection admins can add and remove webhooks from the collection's settings.
+
 ## 2026-12-07
 
 ### Improved
@@ -1296,31 +1308,5 @@ time from the command menu (Cmd+K → "What's new").
 ### Fixed
 
 - Builder-backed Files & media fields now accept direct file URLs in bulk updates.
-
-## 2026-07-27
-
-### Improved
-
-- Content sidebar page lists now load with quiet skeletons and less visual chrome.
-
-## 2026-07-26
-
-### Added
-
-- Sidebar references can now be personally reordered, with Custom, Name, Last edited, and Created options for workspace Files.
-
-### Improved
-
-- Builder reviews stay responsive on large collections and preserve refresh progress when source settings change
-
-### Fixed
-
-- Builder publishing now shows safe validation details instead of a generic server error.
-- Collaborative documents no longer flash duplicated recent blocks when reopened
-- Corrected Builder updates are now reviewed separately from failed earlier attempts, slow hosted writes get a full provider response window, and uncertain outcomes still require reconciliation before retry.
-- Documents now remain read-only until their live collaborative content finishes initial sync.
-- Slash command menus now stay reachable when editing near the bottom of the screen.
-- The slash menu now shows one clear Callout choice instead of duplicate actions
-- View-only collaborators can pin or unpin shared pages while the unavailable add-child control stays aligned and visibly disabled.
 
 For the full list of updates, see the [changelog folder](./changelog/).

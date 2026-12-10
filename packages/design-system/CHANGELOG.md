@@ -1,5 +1,14 @@
 # @agent-native/design-system
 
+## 0.241.0
+
+### Patch Changes
+
+- cb86b70: Halve the grid backdrop opacity on hosted login and sign-up pages in both themes, through a new `--grid-backdrop-opacity` input on the grid backdrop part.
+- 4ca645e: Chat tab strip now uses the shared pill tabs and shows only whole tabs (the rest move into an "Open chats" menu). Adds `TabsTabClose` and its pill styles for a close button inside the active tab. The chat switcher menu rows are plain menu items without an inline close button.
+- Release all public npm packages with a patch version bump.
+- d77cee5: Draw Radix icons at their native 15px size inside icon slots so their 1px strokes stay crisp, and stop ghost icon buttons in an input slot from drawing a tile on hover, press or while their popup is open.
+
 ## 0.240.2
 
 ### Patch Changes
